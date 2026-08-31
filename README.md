@@ -13,7 +13,7 @@ This opinionated starter leverages many modern WordPress development tools:
   - Enhanced WordPress security (folder structure limits access to non-public files and offers more secure passwords through [wp-password-bcrypt](https://github.com/roots/wp-password-bcrypt))
   - Gets WordPress 80% of the way towards becoming a proper [Twelve-Factor App](http://12factor.net/)
 - [Spinup Local WP](https://github.com/cloak-labs/spinup-local-wp) - another NPM package by the CloakWP team that acts as a simple abstraction layer over [Docker + Docker Compose](https://docs.docker.com/compose/), enabling you to quickly spin up your WordPress site locally while in development with zero effort. It includes the following:
-  - PHP 8.2,
+  - PHP 8.4,
   - Nginx server,
   - MariaDB (popular MySQL fork),
   - [WP-CLI](https://wp-cli.org/) - the command-line interface for WordPress,
@@ -24,7 +24,7 @@ This opinionated starter leverages many modern WordPress development tools:
 ## Requirements
 
 - Composer
-- PHP >= 8.0
+- PHP >= 8.4
 - [Docker](https://www.docker.com/get-started) + Docker Compose + Docker Desktop
 - PNPM
 - Node.js
@@ -66,7 +66,7 @@ The Composer install command above will automatically copy the `.env.example` fi
 - Ensure you modify the `APP_NAME` variable for each project, to ensure you don't end up with clashing Docker Containers.
 - You may need to modify `VOLUME_WORDPRESS_PATH` if the "run" commands detailed further below don't work. This variable must point to your WordPress installation folder relative to wherever the `spinup-local-wp` node package root is installed; it should work out-of-the-box with NPM, but not with PNPM which installs packages in a different location.
 - Optionally adjust the `DB_NAME`, `DB_USER`, and `DB_PASSWORD` variables to be more secure and to match your production environment.
-- Modify `.env.local` to override any production variables from `.env` for local development purposes. It is configured by default to cover the required overrides, such as overriding your decoupled front-end's production URL with `http://localhost:5000` via the `MY_FRONTEND_URL` variable.
+- Modify `.env.local` to override any production variables from `.env` for local development purposes. It is configured by default to cover the required overrides, such as overriding your decoupled front-end's production URL with `http://localhost:3000` via the `MY_FRONTEND_URL` variable.
 
 Note: `.env` is gitignored by default, and you likely want to keep it that way to keep your production values secure/secret. So, remember to manually add your `.env` file to your production server environment, or build your own solution for automating that (this will likely be the topic of a guide in the future).
 
