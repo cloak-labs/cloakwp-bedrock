@@ -11,9 +11,14 @@
     "cleanup": "spinup-local-wp dc rm -v",
     "composer": "spinup-local-wp dc run composer",
     "spinup-local-wp": "spinup-local-wp",
-    "generate-env": "php -r \"copy('.env.example', '.env');\""
+    "generate-env": "php -r \"copy('.env.example', '.env');\"",
+    "format": "oxfmt --write .",
+    "format:check": "oxfmt --check ."
   },
   "dependencies": {
     "@cloakwp/spinup-local-wp": "0.1.0"
+  },
+  "devDependencies": {
+    "oxfmt": "0.71.0"
   }
 }
