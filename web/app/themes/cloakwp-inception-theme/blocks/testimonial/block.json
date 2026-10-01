@@ -5,20 +5,11 @@
   "textdomain": "cloakwp",
   "category": "widgets",
   "icon": "editor-quote",
-  "keywords": [
-    "testimonial",
-    "review",
-    "client",
-    "customer",
-    "quote"
-  ],
+  "keywords": ["testimonial", "review", "client", "customer", "quote"],
   "acf": {
     "mode": "edit",
     "renderCallback": "render_acf_block_iframe_preview",
-    "postTypes": [
-      "page",
-      "post"
-    ]
+    "postTypes": ["page", "post"]
   },
   "align": false,
   "supports": {
@@ -29,10 +20,7 @@
     "reusable": false,
     "lock": false,
     "spacing": {
-      "margin": [
-        "top",
-        "bottom"
-      ]
+      "margin": ["top", "bottom"]
     },
     "color": {
       "background": true,

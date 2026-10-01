@@ -5,18 +5,11 @@
   "textdomain": "cloakwp",
   "category": "widgets",
   "icon": "cover-image",
-  "keywords": [
-    "header",
-    "hero",
-    "page header",
-    "page hero"
-  ],
+  "keywords": ["header", "hero", "page header", "page hero"],
   "acf": {
     "mode": "edit",
     "renderCallback": "render_acf_block_iframe_preview",
-    "postTypes": [
-      "page"
-    ]
+    "postTypes": ["page"]
   },
   "align": false,
   "supports": {
@@ -33,9 +26,7 @@
       "text": false
     },
     "spacing": {
-      "margin": [
-        "bottom"
-      ]
+      "margin": ["bottom"]
     }
   },
   "attributes": {

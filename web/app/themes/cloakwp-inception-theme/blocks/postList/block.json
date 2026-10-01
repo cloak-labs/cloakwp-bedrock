@@ -5,13 +5,7 @@
   "textdomain": "cloakwp",
   "category": "widgets",
   "icon": "admin-page",
-  "keywords": [
-    "cards",
-    "posts",
-    "pages",
-    "tiles",
-    "list"
-  ],
+  "keywords": ["cards", "posts", "pages", "tiles", "list"],
   "acf": {
     "mode": "edit",
     "renderCallback": "render_acf_block_iframe_preview"
@@ -25,10 +19,7 @@
     "reusable": false,
     "lock": false,
     "spacing": {
-      "margin": [
-        "top",
-        "bottom"
-      ]
+      "margin": ["top", "bottom"]
     },
     "color": {
       "background": false,

@@ -5,11 +5,7 @@
   "textdomain": "cloakwp",
   "category": "widgets",
   "icon": "external",
-  "keywords": [
-    "cta",
-    "call",
-    "action"
-  ],
+  "keywords": ["cta", "call", "action"],
   "acf": {
     "mode": "edit",
     "renderCallback": "render_acf_block_iframe_preview"
@@ -23,10 +19,7 @@
     "reusable": false,
     "lock": false,
     "spacing": {
-      "margin": [
-        "top",
-        "bottom"
-      ]
+      "margin": ["top", "bottom"]
     },
     "color": {
       "background": true,

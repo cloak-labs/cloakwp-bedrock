@@ -5,13 +5,7 @@
   "textdomain": "cloakwp",
   "category": "widgets",
   "icon": "format-chat",
-  "keywords": [
-    "faqs",
-    "frequently",
-    "questions",
-    "q&a",
-    "answers"
-  ],
+  "keywords": ["faqs", "frequently", "questions", "q&a", "answers"],
   "acf": {
     "mode": "edit",
     "renderCallback": "render_acf_block_iframe_preview"
@@ -25,14 +19,8 @@
     "reusable": false,
     "lock": false,
     "spacing": {
-      "margin": [
-        "top",
-        "bottom"
-      ],
-      "padding": [
-        "top",
-        "bottom"
-      ]
+      "margin": ["top", "bottom"],
+      "padding": ["top", "bottom"]
     },
     "color": {
       "background": true,

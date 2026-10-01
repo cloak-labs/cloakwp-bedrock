@@ -146,10 +146,7 @@
       "margin": true,
       "padding": true,
       "blockGap": true,
-      "units": [
-        "px",
-        "%"
-      ]
+      "units": ["px", "%"]
     },
     "typography": {
       "customFontSize": false,
@@ -347,7 +344,7 @@
               "slug": "gray-950",
               "name": "gray-950",
               "color": "#020617"
-            }   
+            }
           ]
         }
       },
@@ -383,7 +380,7 @@
               "slug": "blue-950",
               "name": "blue-950",
               "color": "#083344"
-            },    
+            },
             {
               "slug": "gray-50",
               "name": "gray-50",
