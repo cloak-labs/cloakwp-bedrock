@@ -12,7 +12,7 @@ This opinionated starter leverages many modern WordPress development tools:
   - mu-plugins autoloader
   - Enhanced WordPress security (folder structure limits access to non-public files and offers more secure passwords through [wp-password-bcrypt](https://github.com/roots/wp-password-bcrypt))
   - Gets WordPress 80% of the way towards becoming a proper [Twelve-Factor App](http://12factor.net/)
-- [Spinup Local WP](https://github.com/cloak-labs/spinup-local-wp) - another NPM package by the CloakWP team that acts as a simple abstraction layer over [Docker + Docker Compose](https://docs.docker.com/compose/), enabling you to quickly spin up your WordPress site locally while in development with zero effort. It includes the following:
+- [CloakWP Local](https://github.com/cloak-labs/cloakwp-local) runs WordPress with Docker Compose. This starter still pins the original `@cloakwp/spinup-local-wp` package. The list below describes that version.
   - PHP 8.4,
   - Nginx server,
   - MariaDB (popular MySQL fork),
@@ -49,7 +49,7 @@ and:
 npm install
 ```
 
-... which installs [Spinup Local WP](https://github.com/cloak-labs/spinup-local-wp).
+This installs the pinned local runtime. To switch to `@cloakwp/local`, follow the [upgrade guide](https://github.com/cloak-labs/cloakwp-local/blob/main/docs/configuration.md#upgrade-from-spinup-local-wp) first.
 
 Optionally run the following to update your plugins/themes to their latest versions:
 
@@ -141,4 +141,4 @@ MailHog comes installed as a service in docker-compose.
 
 ## CLI Tools
 
-[Read more](https://github.com/cloak-labs/cloakwp/tree/feat/localwp/packages/spinup-local-wp) about the CLI tools made available to you via the Spinup Local WP package, such as using the WP-CLI, Composer to add/remove/update plugins & themes, or running Docker commands.
+[CloakWP Local](https://github.com/cloak-labs/cloakwp-local) documents the current CLI. The scripts in this starter use the original `spinup-local-wp` command.
